@@ -1,0 +1,11 @@
+
+name=input("enter student name:")
+roll_no=input("enter rollno:")
+branch=input("enter branch:")
+course=input("enter course:")
+year=input("enter year:")
+print("/n student details")
+print("name:", name)
+print("rol_no:", roll_no)
+print("branch:", branch)
+print("year:", year)
